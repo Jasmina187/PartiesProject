@@ -1,0 +1,32 @@
+﻿@model PartiesData.Entities.Party
+<h2>Edit Party</h2>
+<form asp-action="Edit" method="post" asp-asp-controller="Party">
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label">Title</label>
+        <input asp-for="Title" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Date" class="form-label">Date</label>
+        <input asp-for="Date" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label">Description</label>
+        <input asp-for="Description" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="ImageURL" class="form-label">ImageURL</label>
+        <input asp-for="ImageURL" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="LocationId" class="form-label">Location</label>
+        <select asp-for="LocationId" asp-items="ViewBag.Locations" class="form-select"></select>
+    </div>
+    <div class="mb-3">
+        <label asp-for="OrganizerId" class="form-label">Organizer</label>
+        <select asp-for="OrganizerId" asp-items="ViewBag.Organizers" class="form-select"></select>
+    </div>
+    <div class="mb-3">
+        <button type="submit" class="btn btn-success">Save</button>
+        <a asp-action="Index" asp-controller="Party" class="btn btn-secondary">Back</a>
+    </div>
+</form>

@@ -1,0 +1,31 @@
+﻿@model List<PartiesData.Entities.Organizer>
+<h2>Organizers</h2>
+<a asp-action="Create" asp-controller="Organizer" class="btn btn-success">Add Organizer</a>
+</br>
+</br>
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Phone number</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.PhoneNumber</td>
+                <td>
+                    <div class="mb-3">
+                        <a asp-action="Edit" asp-route-id="@item.Id" style="display:inline" class="btn btn-warning mb-3">Edit</a>
+                        <form asp-action="Delete" asp-route-id="@item.Id" asp-controller="Organizer" method="post" style="display:inline">
+                            <button class="btn btn-danger btn-sm">Delete</button>
+                        </form>
+                    </div>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

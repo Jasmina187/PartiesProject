@@ -1,0 +1,30 @@
+﻿@model List<PartiesData.Entities.Location>
+<h2>Locations</h2>
+<a asp-action="Create" asp-controller="Location" class="btn btn-success">Add Location</a>
+</br>
+</br>
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Address</th>
+            <th> </th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>@item.Address</td>
+                <td>
+                    <form asp-action="Delete" asp-route-id="@item.Id" asp-controller="Location" method="post" style="display:inline">
+                        <button class="btn btn-danger btn-sm">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

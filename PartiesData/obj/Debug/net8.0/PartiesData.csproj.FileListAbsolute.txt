@@ -1,0 +1,15 @@
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\bin\Debug\net8.0\PartiesData.deps.json
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\bin\Debug\net8.0\PartiesData.runtimeconfig.json
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\bin\Debug\net8.0\PartiesData.dll
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\bin\Debug\net8.0\PartiesData.pdb
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\PartiesData.csproj.AssemblyReference.cache
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\PartiesData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\PartiesData.AssemblyInfoInputs.cache
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\PartiesData.AssemblyInfo.cs
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\PartiesData.csproj.CoreCompileInputs.cache
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\PartiesData.sourcelink.json
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\PartiesData.dll
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\refint\PartiesData.dll
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\PartiesData.pdb
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\PartiesData.genruntimeconfig.cache
+C:\Users\Student13\Desktop\MyProjects\PartiesProject\PartiesData\obj\Debug\net8.0\ref\PartiesData.dll

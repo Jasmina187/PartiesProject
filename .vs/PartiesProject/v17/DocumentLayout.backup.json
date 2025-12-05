@@ -1,0 +1,377 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\organizer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\organizer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\party\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\party\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\party\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\party\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\organizer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\organizer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\location\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\location\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\organizer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\organizer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\location\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\location\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\party\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\party\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89429169-8297-46E4-887A-745843B41062}|PartiesData\\PartiesData.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesdata\\entities\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89429169-8297-46E4-887A-745843B41062}|PartiesData\\PartiesData.csproj|solutionrelative:partiesdata\\entities\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\controllers\\organizercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\controllers\\organizercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\controllers\\partycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\controllers\\partycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89429169-8297-46E4-887A-745843B41062}|PartiesData\\PartiesData.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesdata\\partiesprojectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89429169-8297-46E4-887A-745843B41062}|PartiesData\\PartiesData.csproj|solutionrelative:partiesdata\\partiesprojectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Migrations\\20251205061453_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PartiesData\\Migrations\\20251205061453_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89429169-8297-46E4-887A-745843B41062}|PartiesData\\PartiesData.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesdata\\entities\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89429169-8297-46E4-887A-745843B41062}|PartiesData\\PartiesData.csproj|solutionrelative:partiesdata\\entities\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89429169-8297-46E4-887A-745843B41062}|PartiesData\\PartiesData.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesdata\\entities\\organizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89429169-8297-46E4-887A-745843B41062}|PartiesData\\PartiesData.csproj|solutionrelative:partiesdata\\entities\\organizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Migrations\\20251205061208_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PartiesData\\Migrations\\20251205061208_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|c:\\users\\student13\\desktop\\myprojects\\partiesproject\\partiesweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F129A60-DC52-48F1-868F-2789F8E16CEC}|PartiesWeb\\PartiesWeb.csproj|solutionrelative:partiesweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T07:09:12.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T07:02:32.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Location\\Create.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Location\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Location\\Create.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Location\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T07:00:46.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Location\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Location\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Location\\Index.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Location\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T07:00:32.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Organizer\\Create.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Organizer\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Organizer\\Create.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Organizer\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T06:58:16.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Organizer\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Organizer\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Organizer\\Edit.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Organizer\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T06:57:51.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Organizer\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Organizer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Organizer\\Index.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Organizer\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBUAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T06:57:33.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Party\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Party\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Party\\Edit.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Party\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T06:56:23.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Party\\Create.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Party\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Party\\Create.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Party\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T06:54:31.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Party\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartiesWeb\\Views\\Party\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Views\\Party\\Index.cshtml",
+              "RelativeToolTip": "PartiesWeb\\Views\\Party\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T06:49:52.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrganizerController.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Controllers\\OrganizerController.cs",
+              "RelativeDocumentMoniker": "PartiesWeb\\Controllers\\OrganizerController.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Controllers\\OrganizerController.cs",
+              "RelativeToolTip": "PartiesWeb\\Controllers\\OrganizerController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:19:45.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LocationController.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Controllers\\LocationController.cs",
+              "RelativeDocumentMoniker": "PartiesWeb\\Controllers\\LocationController.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Controllers\\LocationController.cs",
+              "RelativeToolTip": "PartiesWeb\\Controllers\\LocationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:19:24.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PartyController.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Controllers\\PartyController.cs",
+              "RelativeDocumentMoniker": "PartiesWeb\\Controllers\\PartyController.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Controllers\\PartyController.cs",
+              "RelativeToolTip": "PartiesWeb\\Controllers\\PartyController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:18:48.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251205061453_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Migrations\\20251205061453_InitialMigration.cs",
+              "RelativeDocumentMoniker": "PartiesData\\Migrations\\20251205061453_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Migrations\\20251205061453_InitialMigration.cs",
+              "RelativeToolTip": "PartiesData\\Migrations\\20251205061453_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:14:53.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251205061208_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Migrations\\20251205061208_InitialMigration.cs",
+              "RelativeDocumentMoniker": "PartiesData\\Migrations\\20251205061208_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Migrations\\20251205061208_InitialMigration.cs",
+              "RelativeToolTip": "PartiesData\\Migrations\\20251205061208_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:12:09.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "PartiesWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\appsettings.json",
+              "RelativeToolTip": "PartiesWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T06:07:54.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Program.cs",
+              "RelativeDocumentMoniker": "PartiesWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesWeb\\Program.cs",
+              "RelativeToolTip": "PartiesWeb\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:07:49.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PartiesProjectContext.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\PartiesProjectContext.cs",
+              "RelativeDocumentMoniker": "PartiesData\\PartiesProjectContext.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\PartiesProjectContext.cs",
+              "RelativeToolTip": "PartiesData\\PartiesProjectContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:03:55.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Party.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Entities\\Party.cs",
+              "RelativeDocumentMoniker": "PartiesData\\Entities\\Party.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Entities\\Party.cs",
+              "RelativeToolTip": "PartiesData\\Entities\\Party.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:58:48.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Organizer.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Entities\\Organizer.cs",
+              "RelativeDocumentMoniker": "PartiesData\\Entities\\Organizer.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Entities\\Organizer.cs",
+              "RelativeToolTip": "PartiesData\\Entities\\Organizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:58:17.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Entities\\Location.cs",
+              "RelativeDocumentMoniker": "PartiesData\\Entities\\Location.cs",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\PartiesProject\\PartiesData\\Entities\\Location.cs",
+              "RelativeToolTip": "PartiesData\\Entities\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:57:59.487Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

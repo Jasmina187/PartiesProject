@@ -1,0 +1,15 @@
+﻿@model PartiesData.Entities.Location
+<h2>Add Location</h2>
+<form asp-action="Create" method="post" asp-asp-controller="Location">
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label">Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Address" class="form-label">Address</label>
+        <input asp-for="Address" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </div>
+</form>
